@@ -1,0 +1,19 @@
+﻿# Build outputs
+**/bin/
+**/obj/
+
+# VS / tooling
+.vs/
+*.user
+*.suo
+
+# Local database
+**/App_Data/
+*.db
+
+# Node
+**/node_modules/
+**/dist/
+
+# Local env overrides
+.env.local

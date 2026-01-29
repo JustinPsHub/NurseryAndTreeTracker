@@ -1,0 +1,58 @@
+﻿{
+  "trees": [
+    {
+      "species": "Apple",
+      "variety": "Wolf River",
+      "rootstock": "M.111",
+      "scion": "Wolf River",
+      "location": "Nursery Row A1",
+      "datePlanted": "2024-04-15",
+      "isGrafted": true,
+      "graftStatus": "Successful",
+      "status": "Nursery"
+    },
+    {
+      "species": "Pear",
+      "variety": "Kieffer",
+      "rootstock": "OHxF 97",
+      "scion": "Kieffer",
+      "location": "Orchard Block 1",
+      "datePlanted": "2023-10-10",
+      "isGrafted": true,
+      "graftStatus": "Successful",
+      "status": "Field"
+    },
+    {
+      "species": "Chestnut",
+      "variety": "Dunstan",
+      "location": "Hillside South",
+      "datePlanted": "2023-09-05",
+      "isGrafted": false,
+      "graftStatus": "None",
+      "status": "Field"
+    }
+  ],
+  "harvestLogs": [
+    {
+      "harvestDate": "2025-08-14",
+      "itemName": "Eggs",
+      "quantity": 96,
+      "unit": "Count",
+      "notes": "Late summer production"
+    },
+    {
+      "harvestDate": "2025-10-02",
+      "itemName": "Black Walnuts",
+      "quantity": 28,
+      "unit": "Lbs",
+      "notes": "Dry week made cracking easy"
+    },
+    {
+      "harvestDate": "2025-06-19",
+      "itemName": "Mixed Produce",
+      "quantity": 42,
+      "unit": "Lbs",
+      "notes": "Beds A-D"
+    }
+  ]
+}
