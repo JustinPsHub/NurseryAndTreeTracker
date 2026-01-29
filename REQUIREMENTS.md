@@ -36,6 +36,13 @@ A local-first Single Page Application (SPA) that helps small-scale homesteaders 
 - Card: Graft Success Rate
 - Chart: Monthly egg production or walnut yield
 
+### Feature Module D: Exports & Labels
+**User Story:** As a user, I want portable outputs I can share or print.
+
+**Requirements:**
+- Export Trees and Harvest Logs to CSV
+- Generate printable QR tag sheets that link back to tree records
+
 ## 4. Data Model (Schema)
 
 ### Table: `Trees`
@@ -64,6 +71,5 @@ A local-first Single Page Application (SPA) that helps small-scale homesteaders 
 - **Performance:** Dashboard loads in under 1 second on localhost.
 
 ## 6. Future Roadmap (Post-MVP)
-- QR code generation for tree tags
 - Photo upload tracking for disease or growth
-- CSV export + cloud database swap for scale
+- Cloud database swap for scale
